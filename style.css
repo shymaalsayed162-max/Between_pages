@@ -1,0 +1,772 @@
+/*
+  Between Pages
+  Colors: white #FFFFFF, baby pink #F7C6D3, dusty rose #D9A0AE,
+          plum #5A3A4A, dark plum #3A2430
+
+  Sections:
+   1. Base
+   2. Navbar
+   3. Hero
+   4. Chapter I
+   5. Authors
+   6. Reading corner
+   7. Photo frames
+   8. Library card
+   9. Postcard and form
+  10. Buttons
+  11. Footer
+  12. Responsive
+*/
+
+/* =========== 1. Base (mobile first) =========== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #ffffff;
+    color: #5a3a4a;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 15.5px;
+    line-height: 1.6;
+}
+img {
+    display: block;
+    width: 100%;
+}
+a {
+    color: #5a3a4a;
+    text-decoration: none;
+}
+h1,
+h2,
+h3,
+.logo,
+.end,
+.number {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: normal;
+    line-height: 1.1;
+}
+h2 {
+    font-size: 40px;
+    margin-bottom: 24px;
+}
+h2 em,
+.end em,
+.word-two {
+    font-family: "Great Vibes", cursive;
+    font-style: normal;
+}
+h2 em {
+    font-size: 120%;
+}
+section {
+    padding: 52px 18px;
+    text-align: center;
+}
+.chapter {
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-style: italic;
+    letter-spacing: 3px;
+}
+.stripes {
+    height: 34px;
+    background-image: url("images/I\ had\ the\ pleasure\ of\ taking\ some\ photos\ of\ the\ lovely\ @ladyorr\ in\ her\ cozy\ therapeutic\ space\ this\ year\ and\ it\ was\ such\ a\ good\ reminder\ that\ branding\ photos\ can\ feel\ grounded\ while\ still\ being\ practical\ and\ polished\ .jfif");
+    border-top: 3px solid #5a3a4a;
+    border-bottom: 3px solid #5a3a4a;
+}
+
+/* =========== 2. Navbar =========== */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 0 14px;
+    background-color: #ffffff;
+    border-bottom: 4px double #5a3a4a;
+}
+.logo {
+    font-size: 26px;
+}
+nav {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+}
+nav a {
+    padding: 18px 6px;
+    border-bottom: 4px solid #ffffff;
+    border-radius: 10px;
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+nav a:hover {
+    background-color: #f7c6d3;
+    border-bottom: 4px solid #d9a0ae;
+}
+nav .ribbon {
+    padding: 18px 10px;
+    background-color: #d9a0ae;
+    border-bottom: 4px solid #d9a0ae;
+    border-radius: 0 0 16px 16px;
+}
+nav .ribbon:hover {
+    background-color: #d9a0ae;
+    border-bottom: 4px solid #5a3a4a;
+}
+
+/* =========== 3. Hero =========== */
+.cover {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 560px;
+    padding: 30px 16px;
+    color: #ffffff;
+    background-color: #5a3a4a;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("images/Pink\ Dream\ Bookstore\ 🎀.jfif");
+    background-size: cover;
+    background-position: center;
+}
+.cover-card {
+    max-width: 560px;
+}
+.edition {
+    padding: 4px 12px;
+    font-size: 14px;
+    font-style: italic;
+    border-top: 1px solid #ffffff;
+    border-bottom: 1px solid #ffffff;
+}
+h1 {
+    margin: 16px 0;
+}
+h1 span {
+    display: block;
+}
+.word-one {
+    font-size: 15vw;
+    font-weight: bold;
+}
+.word-two {
+    font-size: 19vw;
+    line-height: 1;
+    color: #f7c6d3;
+}
+.note {
+    max-width: 420px;
+    margin: 0 auto;
+    font-style: italic;
+}
+
+/* =========== 4. Chapter I: cards that pile up like pages =========== */
+.leaf {
+    position: sticky;
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+    max-width: 620px;
+    min-height: 440px;
+    margin: 0 auto 46px;
+    padding: 30px 24px;
+    text-align: left;
+    color: #ffffff;
+    background-color: #3a2430;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 2px solid #5a3a4a;
+    border-radius: 28px;
+}
+.leaf h3 {
+    margin-bottom: 10px;
+    font-size: 26px;
+}
+.number {
+    font-size: 86px;
+    font-style: italic;
+    color: #f7c6d3;
+    transition: transform 0.4s ease;
+}
+.tag {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #f7c6d3;
+    border-bottom: 1px solid #f7c6d3;
+    transition: transform 0.4s ease;
+}
+.leaf:hover .number {
+    transform: scale(1.15);
+}
+.leaf:hover .tag {
+    transform: translateX(8px);
+}
+
+/* each card: a dark fade on top of its photo */
+.leaf-one {
+    top: 90px;
+    background-image: linear-gradient(
+            to bottom,
+            rgba(58, 36, 48, 0) 35%,
+            rgba(58, 36, 48, 0.92) 78%
+        ),
+        url("images/inst\ kufymisses\ 💫.jfif");
+    background-position: center 38%;
+}
+.leaf-two {
+    top: 115px;
+    background-image: linear-gradient(
+            to bottom,
+            rgba(58, 36, 48, 0) 35%,
+            rgba(58, 36, 48, 0.92) 78%
+        ),
+        url("images/download\ \(18\).jfif");
+    background-position: center;
+}
+.leaf-three {
+    top: 140px;
+    background-image: linear-gradient(
+            to bottom,
+            rgba(58, 36, 48, 0) 35%,
+            rgba(58, 36, 48, 0.92) 78%
+        ),
+        url("images/s.jfif");
+    background-position: center 45%;
+}
+
+/* =========== 5. Authors =========== */
+.genre-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    max-width: 920px;
+    margin: 0 auto;
+}
+.genre {
+    padding: 250px 18px 24px;
+    color: #ffffff;
+    background-color: #3a2430;
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size:
+        100% 100%,
+        100% auto;
+    border: 2px solid #5a3a4a;
+    border-radius: 24px;
+    transition:
+        background-size 0.6s ease,
+        transform 0.35s ease,
+        border-color 0.35s ease;
+}
+.genre:hover {
+    background-size:
+        100% 100%,
+        114% auto;
+    border-color: #d9a0ae;
+    transform: translateY(-8px);
+}
+.genre h3 {
+    font-size: 24px;
+}
+.count {
+    display: inline-block;
+    margin: 6px 0 14px;
+    padding: 2px 14px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #5a3a4a;
+    background-color: #f7c6d3;
+    border-radius: 20px;
+}
+.genre ol {
+    padding-top: 6px;
+    font-size: 14px;
+    text-align: left;
+    list-style-position: inside;
+    border-top: 1px dashed rgba(247, 198, 211, 0.45);
+}
+.genre li {
+    padding: 6px 0;
+    border-bottom: 1px dashed rgba(247, 198, 211, 0.45);
+}
+.genre li span {
+    float: right;
+    font-style: italic;
+}
+
+/* author portraits */
+.austen {
+    background-image: linear-gradient(
+            to bottom,
+            rgba(58, 36, 48, 0) 150px,
+            rgba(58, 36, 48, 0.85) 260px,
+            #3a2430 100%
+        ),
+        url("images/Why\ Jane\ Austen\ Never\ Married\ _\ HISTORY.jfif");
+}
+.bronte {
+    background-image: linear-gradient(
+            to bottom,
+            rgba(58, 36, 48, 0) 150px,
+            rgba(58, 36, 48, 0.85) 260px,
+            #3a2430 100%
+        ),
+        url("images/Charlotte\ Bronte.jfif");
+}
+.alcott {
+    background-image: linear-gradient(
+            to bottom,
+            rgba(58, 36, 48, 0) 150px,
+            rgba(58, 36, 48, 0.85) 260px,
+            #3a2430 100%
+        ),
+        url("images/Louise\ May\ Alcott.jfif");
+}
+.shelley {
+    background-image: linear-gradient(
+            to bottom,
+            rgba(58, 36, 48, 0) 150px,
+            rgba(58, 36, 48, 0.85) 260px,
+            #3a2430 100%
+        ),
+        url("images/Portrait\ of\ Mary\ Shelley.jfif");
+}
+.gaskell {
+    background-image: linear-gradient(
+            to bottom,
+            rgba(58, 36, 48, 0) 150px,
+            rgba(58, 36, 48, 0.85) 260px,
+            #3a2430 100%
+        ),
+        url("images/download\ \(17\).jfif");
+}
+.woolf {
+    background-image: linear-gradient(
+            to bottom,
+            rgba(58, 36, 48, 0) 150px,
+            rgba(58, 36, 48, 0.85) 260px,
+            #3a2430 100%
+        ),
+        url("images/[전시작품]\ 의식의\ 물결\ 버지니아\ 울프;\ Virginia\ Woolf\ The\ Waves\ of\ Consciousness.jfif");
+}
+
+/* =========== 6. Reading corner =========== */
+.gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 26px;
+}
+.gallery h3 {
+    font-size: 22px;
+}
+
+/* =========== 7. Photo frames with a slide-up overlay =========== */
+.frame {
+    position: relative;
+    width: 100%;
+    max-width: 640px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+.frame-small {
+    max-width: 290px;
+}
+.gallery .frame {
+    max-width: 380px;
+}
+.frame img {
+    transition: transform 0.7s ease;
+}
+.frame:hover img {
+    transform: scale(1.08);
+}
+.overlay {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+    padding: 20px 16px;
+    text-align: center;
+    color: #ffffff;
+    background-color: rgba(90, 58, 74, 0.8);
+    transition: transform 0.5s ease;
+}
+
+/* gradient border that appears on hover */
+.leaf::before,
+.card::before,
+.frame::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    padding: 7px;
+    border-radius: inherit;
+    background-image: linear-gradient(
+        135deg,
+        #ffffff,
+        #f7c6d3,
+        #d9a0ae,
+        #5a3a4a
+    );
+    /* keep only the 7px ring, so it follows the round corners */
+    -webkit-mask:
+        linear-gradient(#000 0 0) content-box,
+        linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.6s ease;
+}
+.leaf:hover::before,
+.card:hover::before,
+.frame:hover::before {
+    opacity: 1;
+}
+
+/* =========== 8. Library card =========== */
+.visit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 44px;
+    margin-top: 20px;
+}
+.card {
+    position: relative;
+    width: 100%;
+    max-width: 640px;
+    padding: 20px 12px 30px;
+    border: 6px double #5a3a4a;
+    border-radius: 20px;
+    outline: 10px solid #f7c6d3;
+}
+.card-title {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 14px;
+    font-style: italic;
+}
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+th,
+td {
+    padding: 14px 4px;
+    font-size: 14px;
+    border-bottom: 1px solid #5a3a4a;
+}
+th {
+    background-color: #d9a0ae;
+    border-bottom: 4px double #5a3a4a;
+}
+th:first-child {
+    border-radius: 12px 0 0 12px;
+}
+th:last-child {
+    border-radius: 0 12px 12px 0;
+}
+tr:hover td {
+    color: #ffffff;
+    background-color: #5a3a4a;
+    font-style: italic;
+}
+.due {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 6px 16px;
+    font-style: italic;
+    border: 3px dashed #5a3a4a;
+    border-radius: 12px;
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+.due:hover {
+    background-color: #f7c6d3;
+    border: 3px solid #5a3a4a;
+    transform: scale(1.1);
+}
+
+/* =========== 9. Postcard and form =========== */
+.join {
+    background-color: #d9a0ae;
+}
+.postcard {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    max-width: 920px;
+    margin: 20px auto 0;
+    padding: 22px;
+    text-align: left;
+    background-color: #ffffff;
+    border: 8px dashed #f7c6d3;
+    border-radius: 28px;
+}
+.message {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.message p {
+    font-size: 18px;
+    font-style: italic;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+input,
+select,
+textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: #5a3a4a;
+    background-color: #ffffff;
+    border: 2px solid #5a3a4a;
+    border-radius: 12px;
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+input:hover,
+select:hover,
+textarea:hover {
+    background-color: #f7c6d3;
+    border: 2px solid #d9a0ae;
+}
+
+/* =========== 10. Buttons =========== */
+/* sliding fill */
+.button,
+nav .ribbon {
+    background-image: linear-gradient(#ffffff, #ffffff);
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: 0 100%;
+    transition:
+        background-size 0.45s ease,
+        box-shadow 0.45s ease,
+        color 0.45s ease;
+}
+.button:hover,
+nav .ribbon:hover {
+    background-size: 100% 100%;
+}
+
+/* neon glow */
+.button {
+    display: inline-block;
+    margin-top: 26px;
+    padding: 14px 32px;
+    background-color: #f7c6d3;
+    border: 2px solid #ffffff;
+    border-radius: 30px;
+}
+.button:hover {
+    box-shadow:
+        0 0 8px #ffffff,
+        0 0 22px #f7c6d3,
+        0 14px 40px #f7c6d3;
+}
+
+/* sliding arrow */
+.arrow {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+.button:hover .arrow,
+button:hover .arrow {
+    transform: translateX(5px);
+}
+
+/* 3D press */
+button,
+footer a {
+    background-color: #f7c6d3;
+    border: 2px solid #5a3a4a;
+    border-radius: 30px;
+    box-shadow: 0 7px 0 #5a3a4a;
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease;
+}
+button {
+    padding: 14px;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    color: #5a3a4a;
+    cursor: pointer;
+}
+button:hover,
+footer a:hover {
+    transform: translateY(4px);
+    box-shadow: 0 3px 0 #5a3a4a;
+}
+
+/* =========== 11. Footer =========== */
+footer {
+    padding: 60px 18px;
+    text-align: center;
+    background-color: #f7c6d3;
+}
+.end {
+    margin-bottom: 16px;
+    font-size: 42px;
+}
+footer a {
+    display: inline-block;
+    padding: 10px 22px;
+}
+
+/* =========== 12. Responsive =========== */
+/* phones only: tighter navbar */
+@media (max-width: 699px) {
+    header {
+        padding: 0 8px;
+    }
+    .logo {
+        font-size: 20px;
+    }
+    nav {
+        gap: 0;
+        font-size: 11px;
+    }
+    nav a {
+        padding: 18px 4px;
+    }
+    nav .ribbon {
+        padding: 18px 6px;
+    }
+}
+
+/* tablet and up */
+@media (min-width: 700px) {
+    header {
+        padding: 0 40px;
+    }
+    nav {
+        gap: 14px;
+        font-size: 16px;
+    }
+    nav a {
+        padding: 18px 12px;
+    }
+    h2 {
+        font-size: 56px;
+    }
+    .cover {
+        min-height: 62vw;
+    }
+    .word-one {
+        font-size: 88px;
+    }
+    .word-two {
+        font-size: 112px;
+    }
+    .leaf {
+        gap: 36px;
+        padding: 30px 44px;
+    }
+    .number {
+        font-size: 130px;
+    }
+    .genre-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .gallery {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 22px;
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+    /* each photo grows by its width / height, so all three have the same height */
+    .gallery .frame {
+        flex-basis: 0;
+        min-width: 0;
+        max-width: none;
+    }
+    .gallery .tall {
+        flex-grow: 562;
+    }
+    .gallery .wide {
+        flex-grow: 750;
+    }
+    .card {
+        max-width: 540px;
+    }
+    .postcard {
+        flex-direction: row;
+        max-width: 800px;
+        padding: 32px;
+    }
+    .message {
+        width: 50%;
+        padding-right: 30px;
+        border-right: 2px solid #5a3a4a;
+    }
+    form {
+        width: 50%;
+    }
+}
+
+/* desktop */
+@media (min-width: 1000px) {
+    .visit {
+        flex-direction: row;
+        justify-content: center;
+        gap: 60px;
+    }
+    .card {
+        width: 600px;
+    }
+    /* the overlay waits below the photo until hover */
+    .overlay {
+        transform: translateY(100%);
+    }
+    .frame:hover .overlay {
+        transform: translateY(0);
+    }
+}
+
+/* large screens */
+@media (min-width: 1300px) {
+    .cover {
+        min-height: 700px;
+    }
+}
